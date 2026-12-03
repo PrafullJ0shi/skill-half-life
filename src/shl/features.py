@@ -52,7 +52,7 @@ def revenge_share(con, lo, hi):
     """Share of losing closing fills followed within REVENGE_MINUTES by an open that is bigger
     than the last open before the loss."""
     q = f"""
-    with x as (select address, timestamp, pnl,
+    with x as (select address, timestamp, order_id, price, size, direction, pnl,
         case when direction like 'Open%' then price*size end open_n
       from f where {_between(lo, hi)}),
     y as (select address, timestamp, pnl,
@@ -60,8 +60,8 @@ def revenge_share(con, lo, hi):
         first_value(open_n ignore nulls) over w_next next_open,
         first_value(case when open_n is not null then timestamp end ignore nulls) over w_next next_ts
       from x
-      window w_prev as (partition by address order by timestamp rows between unbounded preceding and 1 preceding),
-             w_next as (partition by address order by timestamp rows between 1 following and unbounded following))
+      window w_prev as (partition by address order by timestamp, order_id, price, size, direction, pnl rows between unbounded preceding and 1 preceding),
+             w_next as (partition by address order by timestamp, order_id, price, size, direction, pnl rows between 1 following and unbounded following))
     select address, count(*) filter (where pnl<0) losses,
       count(*) filter (where pnl<0 and next_ts is not null and prev_open is not null
         and epoch(next_ts)-epoch(timestamp) <= {C.REVENGE_MINUTES*60} and next_open > prev_open) revenge
