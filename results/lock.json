@@ -1,0 +1,19 @@
+{
+  "locked_utc": "2026-12-03T19:22:26+00:00",
+  "input_last_day": "2026-11-07",
+  "population": 50171,
+  "sha256": {
+    "ranking": "6162c4178a5f2f909ed3224da1540aa7882960e258f2abf7389bf0ce821e755f",
+    "categories": "bd147ff68a474fdeb7c4176c4ca5073c2c212d90302f755a7843e440f3397100",
+    "warnings": "253e3346a31cb41267e5c362d71702f577474475951001fe385a3674eab9af60"
+  },
+  "counts": {
+    "good_w1": 3146,
+    "lost_charm_locked": 953,
+    "one_hit_wonder": 3009,
+    "early_warning": 471,
+    "ohw_rule_A": 1413,
+    "ohw_rule_B": 2510,
+    "ohw_rule_C": 2237
+  }
+}
