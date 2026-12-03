@@ -1,0 +1,22 @@
+{
+  "lock": {
+    "text": "locked before the last 10 days",
+    "seed": 8
+  },
+  "half": {
+    "text": "rank memory halves in about 18 days",
+    "seed": 5
+  },
+  "ohw": {
+    "text": "take out the best trade and it is flat",
+    "seed": 2
+  },
+  "score": {
+    "text": "a faint signal, not a trading rule",
+    "seed": 4
+  },
+  "fade": {
+    "text": "gave back more than they made",
+    "seed": 6
+  }
+}
