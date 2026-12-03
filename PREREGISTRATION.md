@@ -72,4 +72,4 @@ No profit claim, no trading rule, no claim that a wallet is a person. 30 days is
 
 ## Amendments
 
-(none yet)
+1. 4 Dec 2026, before any ranking or lock: the one-hit wonder rules A and B count a **closing order** (all closing fills of one wallet that share an order id) as one trade, not a single fill. One order often fills in many slices, and counting slices would hide a one-trade profit. Activity thresholds ("at least 20 closing fills") still count fills. Nothing else changes.
