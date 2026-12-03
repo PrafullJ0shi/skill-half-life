@@ -1,0 +1,7 @@
+category,wallets,median_net_w1_usd,median_net_w2_usd,active_in_w3,median_net_w3_usd_active,share_w3_net_negative_active,mean_weight
+all wallets,50171,-5.0893,-12.9919,0.5242,-40.3667,0.7219,0.5122
+good in W1,3146,1086.8215,1.1056,0.6621,-959.7823,0.6755,0.4627
+lost charm (locked),953,969.4597,-2083.862,0.7051,-1162.9001,0.7679,0.25
+"good in W1, not lost charm",2193,1161.2289,609.5097,0.6434,-776.7145,0.6315,0.5551
+one-hit wonder (locked),3009,271.1361,804.9806,0.5743,-959.6828,0.6898,0.0
+unclassified,44841,-8.0467,-16.7369,0.5119,-31.5318,0.7282,0.5406

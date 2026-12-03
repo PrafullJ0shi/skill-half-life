@@ -1,0 +1,18 @@
+{
+  "eligible_wallets": 6408,
+  "flagged": 3009,
+  "flagged_share_of_eligible": 0.4695692883895131,
+  "rule_A_best_trade": 1413,
+  "rule_B_best_two": 2510,
+  "rule_C_best_day": 2237,
+  "only_A": 0,
+  "only_C": 497,
+  "median_best_trade_share_of_net_flagged": 0.9627690065828046,
+  "median_best_trade_share_of_net_not_flagged": 0.3101820613550596,
+  "median_best_day_share_of_net_flagged": 1.055531104070658,
+  "median_best_day_share_of_net_not_flagged": 0.5037576704156205,
+  "median_net_flagged_usd": 1148.4907569999996,
+  "median_net_not_flagged_usd": 1339.7910329999995,
+  "median_net_after_best_trade_flagged_usd": 35.46787899999998,
+  "median_net_after_best_trade_not_flagged_usd": 849.9465739999998
+}
