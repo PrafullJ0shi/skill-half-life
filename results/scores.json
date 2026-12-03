@@ -1,0 +1,235 @@
+{
+  "lock": {
+    "locked_utc": "2026-12-03T19:22:26+00:00",
+    "input_last_day": "2026-11-07",
+    "population": 50171,
+    "sha256": {
+      "ranking": "6162c4178a5f2f909ed3224da1540aa7882960e258f2abf7389bf0ce821e755f",
+      "categories": "bd147ff68a474fdeb7c4176c4ca5073c2c212d90302f755a7843e440f3397100",
+      "warnings": "253e3346a31cb41267e5c362d71702f577474475951001fe385a3674eab9af60"
+    },
+    "counts": {
+      "good_w1": 3146,
+      "lost_charm_locked": 953,
+      "one_hit_wonder": 3009,
+      "early_warning": 471,
+      "ohw_rule_A": 1413,
+      "ohw_rule_B": 2510,
+      "ohw_rule_C": 2237
+    }
+  },
+  "population": 50171,
+  "active_in_w3": 26302,
+  "active_share_w3": 0.5242470750034881,
+  "T1_rank_vs_w3_net": {
+    "n": 23655,
+    "spearman": 0.026778228834459687,
+    "null_95": [
+      -0.012590232194194428,
+      0.012801096380835214
+    ],
+    "p": 0.0,
+    "outside_band": true
+  },
+  "T1_rank_vs_w3_edge": {
+    "n": 23308,
+    "spearman": -0.0010730680550422999,
+    "null_95": [
+      -0.01312201871714699,
+      0.012818189516558685
+    ],
+    "p": 0.8738,
+    "outside_band": false
+  },
+  "T1_naive_rawnet_vs_w3_net": {
+    "spearman": 0.19513449199899435
+  },
+  "T2_top_decile": {
+    "pool": 26302,
+    "flagged": 2710,
+    "rate_flagged": 0.4265682656826568,
+    "rate_not_flagged": 0.26106307222787384,
+    "rate_pool": 0.27811573264390543,
+    "random_band_95": [
+      0.26199261992619927,
+      0.2944649446494465
+    ],
+    "p_two_sided": 0.0,
+    "outside_band": true,
+    "median_w3_net_top": -23.796404000000003,
+    "median_w3_net_all": -40.3667155,
+    "active_share_top": 0.6572883822459374,
+    "active_share_all": 0.5242470750034881
+  },
+  "T3_lost_charm": {
+    "pool": 2083,
+    "flagged": 672,
+    "rate_flagged": 0.7678571428571429,
+    "rate_not_flagged": 0.631467044649185,
+    "rate_pool": 0.6754680748919827,
+    "random_band_95": [
+      0.6458333333333334,
+      0.7038690476190477
+    ],
+    "p_two_sided": 0.0,
+    "outside_band": true,
+    "median_w3_net_flagged": -1162.9000995000001,
+    "median_w3_net_not_flagged": -776.714501,
+    "good_w1_active_share_w3_flagged": 0.7051416579223505,
+    "good_w1_active_share_w3_not_flagged": 0.6434108527131783
+  },
+  "T4_one_hit_wonder": {
+    "pool": 4103,
+    "flagged": 1728,
+    "rate_flagged": 0.6898148148148148,
+    "rate_not_flagged": 0.584421052631579,
+    "rate_pool": 0.628808189129905,
+    "random_band_95": [
+      0.6116898148148148,
+      0.6458333333333334
+    ],
+    "p_two_sided": 0.0,
+    "outside_band": true,
+    "median_w3_net_flagged": -959.6827925,
+    "median_w3_net_not_flagged": -278.18215899999996,
+    "active_share_flagged": 0.5742771684945165,
+    "active_share_not_flagged": 0.6987349220358929
+  },
+  "T5_early_warning": {
+    "pool": 1070,
+    "flagged": 347,
+    "rate_flagged": 0.6023054755043228,
+    "rate_not_flagged": 0.6154910096818811,
+    "rate_pool": 0.611214953271028,
+    "random_band_95": [
+      0.5677233429394812,
+      0.654178674351585
+    ],
+    "p_two_sided": 0.7448,
+    "outside_band": false,
+    "good_w1_w2_not_losing": 1418
+  },
+  "lost_charm_census": {
+    "good_w1": 3146,
+    "active_in_w3": 2083,
+    "lost_charm_full": 1407,
+    "share_of_active": 0.6754680748919827,
+    "fast_fade_w2_already_negative": 715,
+    "slow_fade_w2_not_negative": 692,
+    "median_net_w1": 1231.8092259999999,
+    "median_net_w2": -26.390424999999972,
+    "median_net_w3": -3058.372358,
+    "median_net_w1_not_lost": 1141.5450070000002,
+    "median_net_w3_not_lost": 1327.450355,
+    "median_giveback_of_peak_lost": 2.0412922954099595,
+    "median_peak_day_lost": 13.0
+  },
+  "lost_charm_traits": [
+    {
+      "trait": "size_growth",
+      "n": 1980,
+      "median_lost": 1.1593482164350917,
+      "median_not_lost": 1.159691733949062,
+      "auc_for_w3_loss": 0.5045590464959568
+    },
+    {
+      "trait": "rate_growth",
+      "n": 2018,
+      "median_lost": 1.1493624772313298,
+      "median_not_lost": 1.0153649167733676,
+      "auc_for_w3_loss": 0.5359354898979269
+    },
+    {
+      "trait": "peak_exposure_growth",
+      "n": 2018,
+      "median_lost": 1.1391238918336173,
+      "median_not_lost": 1.0487945446423965,
+      "auc_for_w3_loss": 0.5448754672300252
+    },
+    {
+      "trait": "coin_switch",
+      "n": 2018,
+      "median_lost": 0.2538291105247114,
+      "median_not_lost": 0.40546011189362513,
+      "auc_for_w3_loss": 0.45251839938051575
+    },
+    {
+      "trait": "revenge_w2",
+      "n": 1749,
+      "median_lost": 0.0,
+      "median_not_lost": 0.0,
+      "auc_for_w3_loss": 0.5098933921514567
+    },
+    {
+      "trait": "revenge_change",
+      "n": 1749,
+      "median_lost": 0.0,
+      "median_not_lost": 0.0,
+      "auc_for_w3_loss": 0.5297950556015072
+    },
+    {
+      "trait": "warn_hits",
+      "n": 2083,
+      "median_lost": 1.0,
+      "median_not_lost": 1.0,
+      "auc_for_w3_loss": 0.5034401113620401
+    }
+  ],
+  "early_spot_traits_w2_not_losing": [
+    {
+      "trait": "size_growth",
+      "n": 1052,
+      "lost": 643,
+      "auc_for_w3_loss": 0.5209420997996098
+    },
+    {
+      "trait": "rate_growth",
+      "n": 1070,
+      "lost": 654,
+      "auc_for_w3_loss": 0.5491740913902611
+    },
+    {
+      "trait": "peak_exposure_growth",
+      "n": 1070,
+      "lost": 654,
+      "auc_for_w3_loss": 0.5718470653963773
+    },
+    {
+      "trait": "coin_switch",
+      "n": 1070,
+      "lost": 654,
+      "auc_for_w3_loss": 0.4108831010350506
+    },
+    {
+      "trait": "revenge_w2",
+      "n": 838,
+      "lost": 522,
+      "auc_for_w3_loss": 0.48836025025461954
+    },
+    {
+      "trait": "revenge_change",
+      "n": 838,
+      "lost": 522,
+      "auc_for_w3_loss": 0.5273382559774965
+    },
+    {
+      "trait": "warn_hits",
+      "n": 1070,
+      "lost": 654,
+      "auc_for_w3_loss": 0.5010806280875089
+    }
+  ],
+  "ohw_census": {
+    "population_eligible": 50171,
+    "flagged": 3009,
+    "locked_rule_counts": {
+      "good_w1": 3146,
+      "lost_charm_locked": 953,
+      "one_hit_wonder": 3009,
+      "early_warning": 471,
+      "ohw_rule_A": 1413,
+      "ohw_rule_B": 2510,
+      "ohw_rule_C": 2237
+    }
+  }
+}

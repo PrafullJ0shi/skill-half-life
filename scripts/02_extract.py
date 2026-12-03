@@ -1,11 +1,11 @@
-"""Copy the fills of the population into two local parquet files (lock part and W3 part).
-Usage: 02_extract.py lock|w3   (the w3 file is only made when the scoring step asks for it)"""
+"""Copy the fills of the population (W1 and W2 days only) into data/fills_lock.parquet.
+W3 is never extracted: scoring reads W3 totals from data/daily.parquet."""
 import sys, duckdb
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from shl import config as C
 SRC = "/workspace/herd-of-top-traders/data/hf"
-part = sys.argv[1]
+part = "lock"
 c = duckdb.connect(); c.execute("pragma threads=4; pragma memory_limit='6GB'")
 if part == "lock":
     lo, hi = C.W1[0], C.LOCK_END

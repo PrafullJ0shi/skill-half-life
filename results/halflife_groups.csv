@@ -1,0 +1,7 @@
+group,wallets,rho_5d,rho_25d,half_life_net,rho_edge_5d,half_life_edge,top_decile_excess_5d,half_life_top_decile
+all,28093,0.2544,0.0079,18.137,0.2423,16.0843,0.0404,no persistence to halve
+herd_verified,113,0.2365,0.04,17.9072,0.2609,15.5099,,no persistence to halve
+herd_control,55,0.2011,-0.029,12.0254,0.3361,13.1458,,no persistence to halve
+size_small,9365,0.2512,-0.0394,15.8445,0.2696,15.3442,0.1361,12.235636499541084
+size_mid,9364,0.2342,-0.0415,16.2072,0.2315,16.3339,0.093,8.940473134925119
+size_large,9364,0.2256,-0.0377,17.2537,0.2262,17.0108,0.0515,7.70604126556151
