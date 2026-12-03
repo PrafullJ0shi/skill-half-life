@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill Half-Life</title>
+<style>
+:root{--paper:#F6F2EA;--ink:#1B1A18;--muted:#5D5A53;--rule:#D2CBBC;--accent:#A3123A}
+@media (prefers-color-scheme:dark){:root{--paper:#141311;--ink:#EFEAE0;--muted:#A9A398;--rule:#3A3731;--accent:#E2486E}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'IBM Plex Sans','Helvetica Neue',Arial,sans-serif}
+main{max-width:880px;margin:0 auto;padding:40px 24px 64px}
+h1,h2{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-weight:600;line-height:1.15}
+h1{font-size:44px;margin:0 0 16px}h2{font-size:28px;margin:64px 0 16px}
+p,li{max-width:68ch}.m{color:var(--muted);font-size:14px}a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--rule)}
+img{width:100%;height:auto;display:block;margin:16px 0}
+</style></head><body><main>
+<h1>Skill Half-Life</h1>
+<p>How long a Hyperliquid wallet's good record lasts, with two categories for Herd of Top Traders: lost charm and one-hit wonders. Preregistered, hash-locked before scoring, no profit claims.</p>
+<p class="m">19 Oct to 17 Nov 2026 fills, 50,171 wallets. Source and full README: <a href="https://github.com/PrafullJ0shi/skill-half-life">github.com/PrafullJ0shi/skill-half-life</a>.</p>
+<table><tr><th>Question</th><th>Answer</th></tr>
+<tr><td>Lost charm (locked / full census)</td><td>953 / 1,407</td></tr>
+<tr><td>One-hit wonders (locked)</td><td>3,009 of 6,408 eligible</td></tr>
+<tr><td>Half-life of rank persistence</td><td>18 days on net PnL</td></tr>
+<tr><td>Rank predicts later net PnL</td><td>Spearman 0.027, edge -0.001</td></tr>
+<tr><td>Early warning for lost charm</td><td>No better than random</td></tr></table>
+<h2>Rank memory</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/persistence-dark.png"><img alt="Rank correlation falls from 0.25 at 5 days to about 0 at 25 days" src="figures/persistence-light.png"></picture>
+<h2>Lost charm</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/lost-charm-dark.png"><img alt="Median cumulative net PnL of wallets that lost charm against the rest" src="figures/lost-charm-light.png"></picture>
+<h2>Blind test</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="figures/scorecard-dark.png"><img alt="Observed flagged rates against random bands" src="figures/scorecard-light.png"></picture>
+<p class="m">Not advice and not a trading rule. Thirty days is short, and the lock proves order inside the repo, not a live forward test.</p>
+</main></body></html>
