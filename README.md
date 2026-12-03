@@ -45,7 +45,7 @@ The 30 days of public fills (183 million fills, perp only) are cut into three 10
   <img alt="W1 19 to 28 Oct, W2 29 Oct to 7 Nov, W3 8 to 17 Nov, with the lock between W2 and W3" src="docs/figures/windows-light.png">
 </picture>
 
-The lock step sees only W1 and W2. It writes a skill ranking, the category of every wallet and the early-warning flags, hashes each file with SHA-256, and `results/lock.json` plus the code were committed (`adf3b8b`, 4 Dec 2026, 00:52 IST) before `scripts/04_score.py` ran. The scorer recomputes the hashes first and stops if a file changed.
+The lock step sees only W1 and W2. It writes a skill ranking, the category of every wallet and the early-warning flags, hashes each file with SHA-256, and `results/lock.json` plus the code were committed (`1f688b5`, author date 4 Dec 2026, 00:52 IST; the history was rewritten once, before the first push, to drop a 129 MB data file added by mistake, so the committer dates of all commits read 01:05 IST while the author dates keep the real order) before `scripts/04_score.py` ran. The scorer recomputes the hashes first and stops if a file changed.
 
 | File | SHA-256 |
 | --- | --- |
